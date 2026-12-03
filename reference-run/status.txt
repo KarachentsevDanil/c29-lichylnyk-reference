@@ -1,0 +1,6 @@
+  Version:           2.1.334
+  Session ID:        f4e5973d-faec-425c-8ea3-0c88cb15ae54
+  Model:             claude-opus-5-5
+  MCP servers:       9 connected, 10 need auth, 1 disabled, 3 failed · /mcp
+  Setting sources:   User settings, Command line arguments
+  Auto mode server:  Enabled

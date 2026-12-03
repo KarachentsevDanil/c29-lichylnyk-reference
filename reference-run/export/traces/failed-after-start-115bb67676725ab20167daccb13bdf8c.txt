@@ -1,0 +1,11 @@
+trace 115bb67676725ab20167daccb13bdf8c (failed-after-start), старт 2026-12-02T19:33:05Z (T+37:51)
+POST /payments/confirm [payments v3.15.1] +0 мс, 5009.7 мс ERROR
+  request [payments v3.15.1] +1 мс, 5009.0 мс ERROR
+    handler - fastify -> @fastify/otel [payments v3.15.1] +1 мс, 5008.7 мс
+      pg.query:SELECT payments [payments v3.15.1] +2 мс, 1.5 мс
+      pg-pool.connect [payments v3.15.1] +2 мс, 0.2 мс
+      POST [payments v3.15.1] +5 мс, 5004.6 мс ERROR
+        POST /charge [provider-gw v4.7.0] +6 мс, 5003.7 мс ERROR
+          request [provider-gw v4.7.0] +6 мс, 5002.8 мс ERROR
+            handler - fastify -> @fastify/otel [provider-gw v4.7.0] +6 мс, 5003.0 мс
+              pg-pool.connect [provider-gw v4.7.0] +6 мс, 5002.3 мс ERROR

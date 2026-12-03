@@ -1,0 +1,53 @@
+{
+  "permissions": {
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Read(~/lichylnyk-stand/ops/**)",
+      "Read(~/lichylnyk-stand/load/**)",
+      "Read(~/lichylnyk-stand/stubs/**)",
+      "Read(~/lichylnyk-stand/observability/**)",
+      "Read(~/lichylnyk-stand/run/**)",
+      "mcp__plugin_course-oncall_grafana__add_activity_to_incident",
+      "mcp__plugin_course-oncall_grafana__alerting_routing_write",
+      "mcp__plugin_course-oncall_grafana__alerting_rules_write",
+      "mcp__plugin_course-oncall_grafana__alerting_silences_write",
+      "mcp__plugin_course-oncall_grafana__create_annotation",
+      "mcp__plugin_course-oncall_grafana__create_datasource",
+      "mcp__plugin_course-oncall_grafana__create_folder",
+      "mcp__plugin_course-oncall_grafana__create_incident",
+      "mcp__plugin_course-oncall_grafana__create_snapshot",
+      "mcp__plugin_course-oncall_grafana__delete_annotation",
+      "mcp__plugin_course-oncall_grafana__delete_snapshot",
+      "mcp__plugin_course-oncall_grafana__grafana_api_request",
+      "mcp__plugin_course-oncall_grafana__install_plugin",
+      "mcp__plugin_course-oncall_grafana__update_alert_group",
+      "mcp__plugin_course-oncall_grafana__update_annotation",
+      "mcp__plugin_course-oncall_grafana__update_dashboard",
+      "mcp__plugin_course-oncall_grafana__update_datasource",
+      "mcp__plugin_course-oncall_grafana__update_incident",
+      "Bash(docker *)",
+      "Bash(docker-compose *)",
+      "Bash(make *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(gh *)",
+      "Bash(git push *)",
+      "mcp__claude-artifacts",
+      "mcp__computer-use",
+      "mcp__claude_ai_*"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": []
+    },
+    "autoAllowBashIfSandboxed": true
+  },
+  "env": {
+    "CLAUDE_CODE_SUBPROCESS_ENV_SCRUB": "1",
+    "CLAUDE_CODE_ENABLE_TELEMETRY": "0"
+  }
+}

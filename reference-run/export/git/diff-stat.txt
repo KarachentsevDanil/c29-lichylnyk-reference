@@ -1,0 +1,7 @@
+ services/payments/src/money.ts           |  4 ++
+ services/payments/src/routes/confirm.ts  | 11 ++++-
+ services/payments/test/confirm.test.ts   | 12 +++++
+ services/payments/test/money.test.ts     | 14 ++++++
+ services/provider-gw/src/charge.ts       | 10 +++--
+ services/provider-gw/test/charge.test.ts | 75 ++++++++++++++++++++++++++++++++
+ 6 files changed, 121 insertions(+), 5 deletions(-)

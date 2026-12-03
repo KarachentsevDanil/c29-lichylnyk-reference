@@ -1,0 +1,16 @@
+trace 56c0c1827abdf177b7ff2b3545b0811 (slow-provider), старт 2026-12-02T19:06:37Z (T+11:23)
+POST /payments/confirm [payments v3.15.1] +0 мс, 4904.9 мс
+  request [payments v3.15.1] +1 мс, 4904.0 мс
+    handler - fastify -> @fastify/otel [payments v3.15.1] +2 мс, 4903.5 мс
+      pg-pool.connect [payments v3.15.1] +2 мс, 0.2 мс
+      pg.query:SELECT payments [payments v3.15.1] +3 мс, 1.4 мс
+      POST [payments v3.15.1] +5 мс, 4899.6 мс
+        POST /charge [provider-gw v4.7.0] +6 мс, 4898.0 мс
+          request [provider-gw v4.7.0] +7 мс, 4897.5 мс
+            handler - fastify -> @fastify/otel [provider-gw v4.7.0] +7 мс, 4897.0 мс
+              pg-pool.connect [provider-gw v4.7.0] +7 мс, 0.2 мс
+              pg.query:BEGIN provider_gw [provider-gw v4.7.0] +8 мс, 0.5 мс
+              pg.query:INSERT provider_gw [provider-gw v4.7.0] +9 мс, 1.7 мс
+              POST [provider-gw v4.7.0] +11 мс, 4889.6 мс
+              pg.query:UPDATE provider_gw [provider-gw v4.7.0] +4902 мс, 1.0 мс
+              pg.query:COMMIT provider_gw [provider-gw v4.7.0] +4903 мс, 1.1 мс

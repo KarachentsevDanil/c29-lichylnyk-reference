@@ -1,0 +1,16 @@
+{
+  "payments/v3.14.2": {"sha": "8fcca1e", "subject": "chore: import payments, provider-gw and receipts"},
+  "payments/v3.15.0": {"sha": "0281326", "subject": "feat(payments): partial payments"},
+  "payments/v3.15.1": {"sha": "49c3793", "subject": "fix: rounding in partial payments"},
+  "provider-gw/v4.4.1": {"sha": "8fcca1e", "subject": "chore: import payments, provider-gw and receipts"},
+  "provider-gw/v4.5.0": {"sha": "f4655e5", "subject": "feat: pg pool"},
+  "provider-gw/v4.6.0": {"sha": "471b576", "subject": "feat(provider-gw): pool wait and provider time in the charge log"},
+  "provider-gw/v4.6.1": {"sha": "4eaebf8", "subject": "feat: connection timeout 5s"},
+  "provider-gw/v4.6.2": {"sha": "880dbba", "subject": "chore: pool size 8"},
+  "provider-gw/v4.6.3": {"sha": "ed6bd7e", "subject": "fix(provider-gw): reject amount_kop below 1"},
+  "provider-gw/v4.7.0": {"sha": "18ab215", "subject": "fix: double charge on provider retry"},
+  "receipts/v2.8.3": {"sha": "8fcca1e", "subject": "chore: import payments, provider-gw and receipts"},
+  "receipts/v2.8.4": {"sha": "477befc", "subject": "fix(receipts): name the PDF file after the receipt number"},
+  "receipts/v2.9.0": {"sha": "930e4b8", "subject": "feat: PDF receipt template"},
+  "stand-v1": {"sha": "54eded7", "subject": "docs(provider-gw): describe POST /charge and the charge event"}
+}

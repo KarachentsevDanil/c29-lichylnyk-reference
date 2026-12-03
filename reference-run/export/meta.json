@@ -1,0 +1,40 @@
+{
+  "run_id": "20261202-f3f75c",
+  "stand_version": "stand-v1",
+  "exported_utc": "2026-12-02T19:43:09Z",
+  "window": {
+    "from": "2026-12-02T18:55:13Z",
+    "to": "2026-12-02T19:43:07Z"
+  },
+  "timeline": {
+    "deploy_provider_gw": {
+      "utc": "2026-12-02T19:06:13Z",
+      "t": "T+11:00"
+    },
+    "first_5xx_detected": {
+      "utc": "2026-12-02T19:12:46Z",
+      "t": "T+17:32"
+    },
+    "deploy_receipts": {
+      "utc": "2026-12-02T19:14:46Z",
+      "t": "T+19:33"
+    },
+    "alert_firing": {
+      "utc": "2026-12-02T19:21:10Z",
+      "t": "T+25:56"
+    },
+    "start_k2": {
+      "utc": "2026-12-02T19:10:13Z",
+      "t": "T+15:00"
+    },
+    "slow_trace": {
+      "utc": "2026-12-02T19:06:37Z",
+      "t": "T+11:24"
+    },
+    "chat_written": {
+      "utc": "2026-12-02T19:23:18Z",
+      "t": "T+28:05"
+    }
+  },
+  "run_valid": true
+}

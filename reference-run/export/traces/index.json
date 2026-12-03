@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "before-deploy",
+    "trace_id": "43a52a1c6d9905d215579ce92aa44e",
+    "start_utc": "2026-12-02T19:05:45Z"
+  },
+  {
+    "kind": "slow-provider",
+    "trace_id": "56c0c1827abdf177b7ff2b3545b0811",
+    "start_utc": "2026-12-02T19:06:37Z"
+  },
+  {
+    "kind": "slow-success-after-start",
+    "trace_id": "8cc95f47d48920e66f0da2666591afb",
+    "start_utc": "2026-12-02T19:33:23Z"
+  },
+  {
+    "kind": "failed-after-start",
+    "trace_id": "115bb67676725ab20167daccb13bdf8c",
+    "start_utc": "2026-12-02T19:33:05Z"
+  },
+  {
+    "kind": "agent",
+    "trace_id": "25c5f36d09727e01e2615997481e974",
+    "start_utc": "2026-12-02T19:16:15Z"
+  },
+  {
+    "kind": "agent",
+    "trace_id": "43a52a1c6d9905d215579ce92aa44e",
+    "start_utc": "2026-12-02T19:05:45Z"
+  },
+  {
+    "kind": "agent",
+    "trace_id": "6c1b914ec2379cd9afb72ecd661eb4",
+    "start_utc": "2026-12-02T19:04:30Z"
+  },
+  {
+    "kind": "agent",
+    "trace_id": "3ad7f49bfc93f5996b0ae5555bf30f9",
+    "start_utc": "2026-12-02T19:09:35Z"
+  },
+  {
+    "kind": "agent",
+    "trace_id": "eb86059586c15156f505873bf01cf10",
+    "start_utc": "2026-12-02T19:21:31Z"
+  },
+  {
+    "kind": "agent",
+    "trace_id": "56c0c1827abdf177b7ff2b3545b0811",
+    "start_utc": "2026-12-02T19:06:37Z"
+  }
+]

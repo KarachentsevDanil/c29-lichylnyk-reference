@@ -1,0 +1,32 @@
+19:35:02 make deploy provider-gw v4.6.3 (відкат)
+19:35:03 rollback provider-gw provider-gw/v4.6.3 ed6bd7e "fix(provider-gw): reject amount_kop below 1" run=20261202-f3f75c (анотація 8, sa-1-oncall-deployer)
+19:35:24 provider-gw: lichylnyk-provider-gw-1 healthy, старий контейнер зупинено (20.9 с)
+19:35:24 відкат завершено
+19:35:25 rps=8.739 5xx/30s=38.996 p95_1m=7.372 err5m=0.259 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:35:40 rps=8.74 5xx/30s=10.508 p95_1m=7.336 err5m=0.259 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:35:55 rps=8.7 5xx/30s=0.0 p95_1m=7.095 err5m=0.259 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:36:10 rps=8.723 5xx/30s=0.0 p95_1m=6.472 err5m=0.24 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:36:26 rps=7.999 5xx/30s=0.0 p95_1m=1.491 err5m=0.24 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:36:41 rps=7.999 5xx/30s=0.0 p95_1m=1.491 err5m=0.214 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:36:56 rps=7.979 5xx/30s=0.0 p95_1m=1.491 err5m=0.214 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:37:11 rps=7.979 5xx/30s=0.0 p95_1m=1.491 err5m=0.188 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:37:26 rps=7.979 5xx/30s=0.0 p95_1m=1.491 err5m=0.188 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:37:41 rps=7.979 5xx/30s=0.0 p95_1m=1.491 err5m=0.161 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:37:57 rps=7.998 5xx/30s=0.0 p95_1m=1.491 err5m=0.161 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:38:12 rps=8.038 5xx/30s=0.0 p95_1m=1.491 err5m=0.135 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:38:27 rps=8.017 5xx/30s=0.0 p95_1m=1.491 err5m=0.135 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:38:42 rps=8.037 5xx/30s=0.0 p95_1m=1.491 err5m=0.109 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:38:57 rps=7.978 5xx/30s=0.0 p95_1m=1.491 err5m=0.109 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:39:12 rps=8.018 5xx/30s=0.0 p95_1m=1.49 err5m=0.081 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:39:28 rps=7.979 5xx/30s=0.0 p95_1m=1.491 err5m=0.081 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:39:43 rps=8.0 5xx/30s=0.0 p95_1m=1.491 err5m=0.056 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:39:58 rps=7.979 5xx/30s=0.0 p95_1m=1.491 err5m=0.056 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:40:13 rps=7.98 5xx/30s=0.0 p95_1m=1.491 err5m=0.029 alerts=2026-12-02T19-21-15-062Z-001-firing.json 
+19:40:28 rps=7.999 5xx/30s=0.0 p95_1m=1.491 err5m=0.029 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:40:44 rps=7.999 5xx/30s=0.0 p95_1m=1.491 err5m=0.003 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:40:59 rps=8.019 5xx/30s=0.0 p95_1m=1.49 err5m=0.003 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:41:14 rps=7.974 5xx/30s=0.0 p95_1m=1.491 err5m=0.0 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:41:29 rps=7.999 5xx/30s=0.0 p95_1m=1.491 err5m=0.0 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:41:44 rps=7.959 5xx/30s=0.0 p95_1m=1.491 err5m=0.0 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:42:00 rps=8.019 5xx/30s=0.0 p95_1m=1.49 err5m=0.0 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 
+19:42:15 rps=7.999 5xx/30s=0.0 p95_1m=1.491 err5m=0.0 alerts=2026-12-02T19-21-15-062Z-001-firing.json 2026-12-02T19-40-15-086Z-002-resolved.json 

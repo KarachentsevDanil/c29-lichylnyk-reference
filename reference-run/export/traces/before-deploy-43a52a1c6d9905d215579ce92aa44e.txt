@@ -1,0 +1,15 @@
+trace 43a52a1c6d9905d215579ce92aa44e (before-deploy), старт 2026-12-02T19:05:45Z (T+10:31)
+POST /payments/confirm [payments v3.15.1] +0 мс, 1364.0 мс
+  request [payments v3.15.1] +0 мс, 1363.7 мс
+    handler - fastify -> @fastify/otel [payments v3.15.1] +0 мс, 1363.5 мс
+      pg-pool.connect [payments v3.15.1] +0 мс, 0.1 мс
+      pg.query:SELECT payments [payments v3.15.1] +0 мс, 10.5 мс
+      POST [payments v3.15.1] +11 мс, 1351.8 мс
+        POST /charge [provider-gw v4.6.3] +12 мс, 1350.9 мс
+          request [provider-gw v4.6.3] +12 мс, 1350.6 мс
+            handler - fastify -> @fastify/otel [provider-gw v4.6.3] +12 мс, 1350.5 мс
+              pg.query:INSERT provider_gw [provider-gw v4.6.3] +12 мс, 5.5 мс
+              pg-pool.connect [provider-gw v4.6.3] +12 мс, 0.1 мс
+              POST [provider-gw v4.6.3] +18 мс, 1341.9 мс
+              pg.query:UPDATE provider_gw [provider-gw v4.6.3] +1361 мс, 1.0 мс
+              pg-pool.connect [provider-gw v4.6.3] +1361 мс, 0.1 мс

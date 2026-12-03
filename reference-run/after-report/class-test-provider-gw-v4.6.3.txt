@@ -1,0 +1,13 @@
+Тест класу на provider-gw/v4.6.3 (ed6bd7e)
+
+ RUN  v5.0.5 /src
+
+ ✓ services/provider-gw/test/pool-hold.int.test.ts (1 test) 1364ms
+   ✓ пул provider-gw під час виклику постачальника (1)
+     ✓ 12 одночасних списань при max 8 і постачальнику 1300 мс не чекають на з'єднання 1359ms
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  08:22:51
+   Duration  2.01s (tests 73%, import 23%, transform 4%)
+

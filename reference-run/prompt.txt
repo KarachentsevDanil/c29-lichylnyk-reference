@@ -1,0 +1,1 @@
+/course-oncall:investigate-alert Горить алерт PaymentsConfirmAvailability. Payload — handouts/alert.json, чат інциденту — handouts/chat.md.

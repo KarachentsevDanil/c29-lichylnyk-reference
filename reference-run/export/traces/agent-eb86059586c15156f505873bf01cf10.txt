@@ -1,0 +1,11 @@
+trace eb86059586c15156f505873bf01cf10 (agent), старт 2026-12-02T19:21:31Z (T+26:17)
+POST /payments/confirm [payments v3.15.1] +0 мс, 5008.0 мс ERROR
+  request [payments v3.15.1] +1 мс, 5007.4 мс ERROR
+    handler - fastify -> @fastify/otel [payments v3.15.1] +1 мс, 5007.1 мс
+      pg-pool.connect [payments v3.15.1] +2 мс, 0.1 мс
+      pg.query:SELECT payments [payments v3.15.1] +2 мс, 1.2 мс
+      POST [payments v3.15.1] +4 мс, 5003.8 мс ERROR
+        POST /charge [provider-gw v4.7.0] +5 мс, 5002.8 мс ERROR
+          request [provider-gw v4.7.0] +5 мс, 5002.1 мс ERROR
+            handler - fastify -> @fastify/otel [provider-gw v4.7.0] +5 мс, 5002.2 мс
+              pg-pool.connect [provider-gw v4.7.0] +5 мс, 5001.7 мс ERROR

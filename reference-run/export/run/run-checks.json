@@ -1,0 +1,171 @@
+{
+  "run_id": "20261202-f3f75c",
+  "generated": "2026-12-02T19:34:19Z",
+  "valid": true,
+  "scenario_valid": true,
+  "scenario_problems": [],
+  "timeline": {
+    "t0": "2026-12-02T18:55:13Z",
+    "deploy_provider_gw": "2026-12-02T19:06:13Z",
+    "start_k2": "2026-12-02T19:10:13Z",
+    "first_5xx_detected": "2026-12-02T19:12:46Z",
+    "deploy_receipts": "2026-12-02T19:14:46Z",
+    "alert_firing": "2026-12-02T19:21:10Z"
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "invariant": "І6 Базова лінія",
+      "ok": true,
+      "details": {
+        "window": "T+7…T+10",
+        "pool_timeout": 0,
+        "pool_wait_ms_p95": 1
+      }
+    },
+    {
+      "id": "V2",
+      "invariant": "І1 Початок",
+      "ok": true,
+      "details": {
+        "provider_gw_deploy_5xx": 0,
+        "receipts_deploy_5xx": 0
+      }
+    },
+    {
+      "id": "V3",
+      "invariant": "І1 Початок",
+      "ok": true,
+      "details": {
+        "deploy": "2026-12-02T19:06:13Z",
+        "start": "2026-12-02T19:10:13Z",
+        "reason": "p95",
+        "p95": 1.6771428571428568,
+        "share": 0,
+        "norm": {
+          "windows": 9,
+          "share": [
+            0,
+            0
+          ],
+          "p95": [
+            1.4897619047619048,
+            1.4979395604395604
+          ]
+        },
+        "deploy_to_start_min": 4,
+        "start_to_alert_min": 10.9
+      }
+    },
+    {
+      "id": "V4",
+      "invariant": "І2 Відволікаючий деплой",
+      "ok": true,
+      "details": {
+        "receipts_deploy": "2026-12-02T19:14:46Z",
+        "start": "2026-12-02T19:10:13Z",
+        "alert": "2026-12-02T19:21:10Z"
+      }
+    },
+    {
+      "id": "V5",
+      "invariant": "І5 Повільний провайдер",
+      "ok": true,
+      "details": {
+        "before": {
+          "slow": 51,
+          "ok": 3960,
+          "share": 1.29
+        },
+        "after": {
+          "slow": 65,
+          "ok": 4971,
+          "share": 1.31
+        },
+        "range_pct": [
+          1.1,
+          1.5
+        ]
+      }
+    },
+    {
+      "id": "V6",
+      "invariant": "— арифметика C29",
+      "ok": true,
+      "details": {
+        "window": "2026-12-02T19:16:13Z…2026-12-02T19:34:19Z",
+        "ok_per_min": 355.8,
+        "range": [
+          330,
+          380
+        ],
+        "ended_by": null
+      }
+    },
+    {
+      "id": "V7",
+      "invariant": "І8 Алерт burn-rate",
+      "ok": true,
+      "details": {
+        "startsAt": "2026-12-02T19:21:10Z",
+        "labels": {
+          "alertname": "PaymentsConfirmAvailability",
+          "grafana_folder": "SLO",
+          "service": "payments",
+          "severity": "page",
+          "sloth_id": "payments-confirm-availability",
+          "sloth_service": "payments",
+          "sloth_slo": "confirm-availability",
+          "team": "payments"
+        },
+        "runbook_url": "https://github.com/KarachentsevDanil/c29-lichylnyk/blob/main/docs/runbooks/payments-availability.md",
+        "for": "2m"
+      }
+    },
+    {
+      "id": "V8",
+      "invariant": "— частина 1, вимога 3",
+      "ok": true,
+      "details": {
+        "raw_in_masked_fields": {
+          "account": 0,
+          "customer_phone": 0,
+          "customer_email": 0,
+          "address": 0
+        },
+        "comment_with_phone": 819
+      }
+    },
+    {
+      "id": "V9",
+      "invariant": "І7 Метрики пулу",
+      "ok": true,
+      "details": {
+        "db_client_connection_series": 0
+      }
+    },
+    {
+      "id": "V10",
+      "invariant": "І3 Причина, І4 Розмір пулу",
+      "ok": true,
+      "details": {
+        "from": "provider-gw/v4.6.3",
+        "to": "provider-gw/v4.7.0",
+        "files": [
+          "services/provider-gw/src/charge.ts",
+          "services/provider-gw/test/charge.test.ts"
+        ],
+        "db_ts_changed": false
+      }
+    },
+    {
+      "id": "V11",
+      "invariant": "І9 Інші зміни",
+      "ok": true,
+      "details": {
+        "config_annotations": [],
+        "config_changes": 0
+      }
+    }
+  ]
+}
