@@ -22,10 +22,12 @@ type Executor = Pick<NodePgDatabase, "insert" | "update" | "transaction">;
 
 export function paymentsRepo(db: Executor): PaymentsRepo {
   return {
+    // Ідемпотентно: повтор із тим самим ключем повертає той самий платіж.
     async insertPayment(p) {
       const [row] = await db
         .insert(payments)
         .values({ ...p, status: "pending" })
+        .onConflictDoUpdate({ target: payments.idempotencyKey, set: { updatedAt: new Date() } })
         .returning({ id: payments.id });
       return { ...p, id: row.id };
     },

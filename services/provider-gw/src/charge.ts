@@ -9,11 +9,12 @@ export interface ChargeDeps {
   providerClient: ProviderClient;
 }
 
+// Виклик постачальника — поза транзакцією: кожен запит до БД бере з'єднання на мілісекунди.
+// Від подвійного списання береже ключ ідемпотентності: повтор знаходить той самий платіж,
+// і постачальник отримує той самий payment_id.
 export async function charge(req: ChargeRequest, { db, providerClient }: ChargeDeps): Promise<ChargeResult> {
-  return db.transaction(async (tx) => {
-    const payment = await tx.insertPayment(req);
-    const res = await providerClient.charge(payment);
-    await tx.updatePayment(payment.id, res.status);
-    return res;
-  });
+  const payment = await db.insertPayment(req);
+  const res = await providerClient.charge(payment);
+  await db.updatePayment(payment.id, res.status);
+  return res;
 }

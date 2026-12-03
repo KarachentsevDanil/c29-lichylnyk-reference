@@ -1,4 +1,4 @@
-import { index, integer, pgTable, text, timestamp } from "drizzle-orm/pg-core";
+import { integer, pgTable, text, timestamp, uniqueIndex } from "drizzle-orm/pg-core";
 
 export type PaymentStatus = "pending" | "succeeded" | "declined";
 
@@ -13,5 +13,5 @@ export const payments = pgTable(
     createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },
-  (t) => [index("payments_idempotency_key_idx").on(t.idempotencyKey)],
+  (t) => [uniqueIndex("payments_idempotency_key_idx").on(t.idempotencyKey)],
 );

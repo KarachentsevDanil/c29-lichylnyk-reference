@@ -23,7 +23,10 @@ class FakeRepo implements PaymentsRepo {
   rows: Array<Payment & { status: PaymentStatus }> = [];
   private nextId = 500001;
 
+  // Як унікальний індекс на idempotency_key: повтор повертає той самий платіж.
   async insertPayment(p: NewPayment): Promise<Payment> {
+    const found = this.rows.find((r) => r.idempotencyKey === p.idempotencyKey);
+    if (found) return { ...p, id: found.id };
     const row = { ...p, id: this.nextId++, status: "pending" as const };
     this.rows.push(row);
     return { ...p, id: row.id };
@@ -67,9 +70,9 @@ describe("charge", () => {
     expect(db.rows).toEqual([expect.objectContaining({ id: res.paymentId, status: "succeeded" })]);
   });
 
-  it("збій постачальника не лишає платежу в pending", async () => {
+  it("після збою постачальника платіж лишається в pending для повтору з тим самим ключем", async () => {
     const db = new FakeRepo();
     await expect(charge(req, { db, providerClient: providerStub({ fail: 1 }) })).rejects.toThrow();
-    expect(db.rows).toEqual([]);
+    expect(db.rows).toEqual([expect.objectContaining({ idempotencyKey: req.idempotencyKey, status: "pending" })]);
   });
 });
