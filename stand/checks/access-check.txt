@@ -2,10 +2,10 @@ OK   P3 анонімний запит: GET http://127.0.0.1:3300/api/search бе
 OK   P4 порти, які стенд публікує на хост: 127.0.0.1:3300->3000/tcp 
      довідка: порт 3100 на хості відповідає, але стенд його не публікує (інший процес)
 токен агента: sa-1-investigation-agent
-OK   P1 анотація: POST /api/annotations → 403 {"accessErrorId":"ACE4831255864","message":"You'll need additional permissions to perform this action. Permissions needed: annotations:create","title":"Access denied"}
-OK   P2 silence: POST /api/alertmanager/grafana/api/v2/silences → 403 {"accessErrorId":"ACE7059968639","message":"You'll need additional permissions to perform this action. Permissions needed: all of any of alert.instances:read, alert.silences:read, any of alert.instances:create, alert.instances:write, alert.silences:create, alert.silences:write","title":"Access denied"}
-OK   P2 дашборд: POST /api/dashboards/db → 403 {"accessErrorId":"ACE0886295571","message":"You'll need additional permissions to perform this action. Permissions needed: any of dashboards:create, dashboards:write","title":"Access denied"}
-НЕМАЄ ДАНИХ P5 Loki за 2 год: записів із полями ПДн ще немає — повтори після make scenario
-OK   P13 роль Viewer; останній токен діє до 2026-12-03T02:55:06Z (≈8.0 год)
-OK   P6 сирих ПДн: docker logs 8 контейнерів, pg_dump трьох баз, Tempo 0 трейсів (ще немає — повтори після make scenario) — не знайдено
-перевірено 2026-12-02T18:55:07Z
+OK   P1 анотація: POST /api/annotations → 403 {"accessErrorId":"ACE9372462284","message":"You'll need additional permissions to perform this action. Permissions needed: annotations:create","title":"Access denied"}
+OK   P2 silence: POST /api/alertmanager/grafana/api/v2/silences → 403 {"accessErrorId":"ACE4803800811","message":"You'll need additional permissions to perform this action. Permissions needed: all of any of alert.instances:read, alert.silences:read, any of alert.instances:create, alert.instances:write, alert.silences:create, alert.silences:write","title":"Access denied"}
+OK   P2 дашборд: POST /api/dashboards/db → 403 {"accessErrorId":"ACE5565366828","message":"You'll need additional permissions to perform this action. Permissions needed: any of dashboards:create, dashboards:write","title":"Access denied"}
+OK   P5 Loki за 2 год: сирих значень у маскованих полях {"account":0,"customer_phone":0,"customer_email":0,"address":0}; маскованих рахунків 1337; телефон у comment — 66 записів (поле не маскується)
+OK   P13 роль Viewer; останній токен діє до 2026-12-04T00:54:34Z (≈7.9 год)
+OK   P6 сирих ПДн: docker logs 10 контейнерів, pg_dump трьох баз, Tempo 100 трейсів — не знайдено
+перевірено 2026-12-03T16:59:24Z
